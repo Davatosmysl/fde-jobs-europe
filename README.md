@@ -1,20 +1,25 @@
 # Forward deployed, integration and implementation jobs in Europe
 
-179 open roles in 26 countries, posted in the last 7 days. Updated every morning, last on 29 December 2026.
+135 open roles in 24 countries, posted in the last 7 days. Updated every morning, last on 30 December 2026.
 
 For engineers who take software the last mile: into a customer's systems, data and daily work. Every link goes to the
 employer's own posting or to a public employment service.
 
 **[All roles, with filters for country, language, seniority and remote work](https://lastmilejobs.eu/?utm_source=github)** · [RSS feed](https://lastmilejobs.eu/feed.xml) · [Hiring numbers](https://lastmilejobs.eu/hiring?utm_source=github)
 
-The full board has 727 roles this week. It also lists ads from job search engines, which aren't repeated here.
+The full board has 850 roles this week. It also lists ads from job search engines, which aren't repeated here.
 
-## Forward deployed (31)
+## Forward deployed (25)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Principal Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/8518046) | Fin | London, England | 29 Dec |
+| [Forward Deployed Engineer / Salesforce (H/F)](https://jobs.smartrecruiters.com/Magellan/744000169247054-forward-deployed-engineer-salesforce-h-f-) | Magellan | Paris, IDF, France | 29 Dec |
+| [Forward Deployed Engineer, Lumo for Business](https://job-boards.eu.greenhouse.io/proton/jobs/5089857101) | Proton | Geneva; Zurich | 29 Dec |
 | [MarTech Client \#3 \| Forward Deployed Engineer (UK)](https://sd-solutions.breezy.hr/p/259aa033225201-martech-client-3-forward-deployed-engineer-uk) | SD Solutions | London, United Kingdom | 29 Dec |
-| [Forward Deployed Engineer / Salesforce (H/F)](https://jobs.smartrecruiters.com/Magellan/744000169117004-forward-deployed-engineer-salesforce-h-f-) | Magellan | Paris, IDF, France | 28 Dec |
+| [Forward Deployed Engineer, AWS Forward Deployed Engineering](https://www.amazon.jobs/en/jobs/10638427/forward-deployed-engineer-aws-forward-deployed-engineering) | Amazon | London, England, GBR | 29 Dec |
+| [Sr Forward Deployed Engineer, AWS Forward Deployed Engineering](https://www.amazon.jobs/en/jobs/10638424/sr-forward-deployed-engineer-aws-forward-deployed-engineering) | Amazon | London, England, GBR | 29 Dec |
+| [Delivery Consultant - AI/ML, Professional Services - AWS Industries](https://www.amazon.jobs/en/jobs/10637920/delivery-consultant-ai-ml-professional-services-aws-industries) | Amazon | Zurich, CHE | 29 Dec |
 | [Forward Deployed Engineer – IA & Software Engineering (H/F)](https://jobs.smartrecruiters.com/ALTEN/744000169115519-forward-deployed-engineer-ia-software-engineering-h-f-) | ALTEN | Paris, IDF, France | 28 Dec |
 | [Deployment Strategist](https://jobs.ashbyhq.com/wonderful/ef6e666d-ba11-4a3c-b340-37c69193b535) | wonderful | Germany | 27 Dec |
 | [Founding Deployment Strategist](https://jobs.ashbyhq.com/true-talent-solutions-partners/689ea99f-096f-496e-9e44-d1061d4896e7) | true-talent-solutions-partners | London | 26 Dec |
@@ -33,80 +38,60 @@ The full board has 727 roles this week. It also lists ads from job search engine
 | [Senior Forward Deployed Engineer \| Europe \| Kimchi](https://cast.ai/careers/apply/?gh_jid=4561514009) | Cast AI | European Union | 23 Dec |
 | [AI & Analytics FDE](https://jobs.lever.co/jobgether/aa314ee5-e741-449d-a989-5236a408f9ca) | jobgether | France (Remote) | 23 Dec |
 | [Senior (Staff) Forward Deployed Engineer (m/w/d) – AI-native Software Factory](https://jobs.lever.co/jobgether/2a41741f-09a9-4ad4-aea4-c22277687b20) | jobgether | Germany (Remote) | 23 Dec |
-| [Forward Deployed Solution Strategist (Netherlands)](https://jobs.ashbyhq.com/lyric/7a0430a4-1e72-4c51-9fb4-1cdf0f4c7516) | Lyric | Amsterdam | 22 Dec |
-| [Forward Deployed Engagement Lead (Netherlands)](https://jobs.ashbyhq.com/lyric/94b0c414-d9b5-49d8-b417-c3b5465e6c94) | Lyric | Amsterdam | 22 Dec |
-| [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/3165a9ef-9194-44ef-92c8-01c498f70ce9) | Clera | Munich | 22 Dec |
-| [Forward AI Deployment Engineer (FDE)](https://jobs.smartrecruiters.com/SigmaSoftware2/744000168547949-forward-ai-deployment-engineer-fde-) | Sigma Software | Munich, BY, Germany (Remote) | 22 Dec |
-| [Senior Forward Deployed Engineer](https://jobs.smartrecruiters.com/Sia/744000168514032-senior-forward-deployed-engineer) | Sia | Amsterdam, NH, Netherlands | 22 Dec |
-| [Forward Deployed Engineer - French Speaking](https://jobs.ashbyhq.com/happyrobot.ai/1381c729-5d21-4345-94b8-08ba4a37063a) | happyrobot.ai | Paris | 22 Dec |
-| [Senior Forward Deployed Engineer (m/f/d)](https://jobs.smartrecruiters.com/SIXT/744000168504190-senior-forward-deployed-engineer-m-f-d-) | SIXT SE | Munich, BY, Germany | 22 Dec |
-| [Software Engineer to Forward Deployed AI Engineer](https://job-boards.eu.greenhouse.io/indiciumai/jobs/5086877101) | Indicium AI | London | 22 Dec |
-| [Forward Deployed Engineer \| Finance](https://werkenbijadesso.recruitee.com/o/forward-deployed-engineer-finance) | adesso Netherlands | Utrecht, Nederland | 22 Dec |
-| [Forward Deployed Engineer \| Retail & E-commerce](https://werkenbijadesso.recruitee.com/o/forward-deployed-engineer-retail-e-commerce) | adesso Netherlands | Utrecht, Nederland | 22 Dec |
-| [Forward Deployed Engineer \| Utilities](https://werkenbijadesso.recruitee.com/o/forward-deployed-engineer-utilities) | adesso Netherlands | Utrecht, Nederland | 22 Dec |
 
-## Integration (20)
+## Integration (15)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Senior Integration and Solution Specialist](https://jobs.ashbyhq.com/satispay/1af8518b-415b-4cfb-9a00-306e2ebfa5d1) | satispay | Milan, Italy | 29 Dec |
+| [Solution Architect – Warehouse Management & Retail Integrations](https://arbetsformedlingen.se/platsbanken/annonser/31908105) | Veritaz AB | Stockholm, Sweden | 29 Dec |
+| [API Platform Engineer (Apigee)](https://jobs.smartrecruiters.com/SopraSteria1/744000169217989-api-platform-engineer-apigee-) | Sopra Steria | Alacant, VC, Spain | 29 Dec |
 | [Integrationsarkitekt för digital vårdinformation (distans)](https://arbetsformedlingen.se/platsbanken/annonser/31906197) | Soros Consulting AB | Göteborg, Sweden | 28 Dec |
 | [Lösningsarkitekt lager, varuflöden och butikssystem (Stockholm)](https://arbetsformedlingen.se/platsbanken/annonser/31906195) | Soros Consulting AB | Stockholm, Sweden | 28 Dec |
 | [Integration Consultant - Tieto Caretech (m/f/d)](https://jobs.smartrecruiters.com/Tieto2/744000169082019-integration-consultant-tieto-caretech-m-f-d-) | Tieto | Solna, Sweden | 28 Dec |
-| [Data Integration Engineer (Qlik Replicate/Kafka/AWS)](https://careers.nttdata.com/global/en/job/114be16a30b8050/Data-Integration-Engineer-Qlik-Replicate-Kafka-AWS) | NTT DATA | Cluj, Romania; Brasov, Romania; Bucuresti, Romania; Iasi, Romania; Sibiu, Romania; Romania; Timisoara, Romania | 27 Dec |
 | [API Integration Specialist API Management, Azure & GenAI/LLM Integration](https://arbetsformedlingen.se/platsbanken/annonser/31900006) | Hykmann Global Business Solutions AB | STOCKHOLM, Sweden | 24 Dec |
 | [Solution Architect Integration, Inventory Manage & Retail Systems(POS)](https://arbetsformedlingen.se/platsbanken/annonser/31900002) | Hykmann Global Business Solutions AB | STOCKHOLM, Sweden | 24 Dec |
-| [API Platform Engineer (Apigee)](https://jobs.smartrecruiters.com/SopraSteria1/744000168876709-api-platform-engineer-apigee-) | Sopra Steria | Alacant, VC, Spain | 24 Dec |
+| [API & Integration Developer](https://apply.workable.com/j/24618E5742) | EUROPEAN DYNAMICS | Paris, France (remote) | 24 Dec |
 | [Teknisk produktägare för integrationer mot Dynamics 365 (Södertälje)](https://arbetsformedlingen.se/platsbanken/annonser/31899281) | Soros Consulting AB | Södertälje, Sweden | 23 Dec |
 | [Integration Architect - Securitas Technology Europe](https://securitas.teamtailor.com/jobs/8941629-integration-architect-securitas-technology-europe) | Securitas | Stockholm, Sweden | 23 Dec |
-| [Teknisk Systemspecialist inom Integration](https://arbetsformedlingen.se/platsbanken/annonser/31896979) | Agile Resources AB | Göteborg, Sweden | 23 Dec |
 | [Lösningsarkitekt inom retail och integration](https://arbetsformedlingen.se/platsbanken/annonser/31896946) | Agile Resources AB | Solna, Sweden | 23 Dec |
 | [API Manager Administrator / Integration Specialist](https://arbetsformedlingen.se/platsbanken/annonser/31896916) | Agile Resources AB | Stockholm, Sweden | 23 Dec |
 | [Infrastrukturutvecklare - middleware](https://arbetsformedlingen.se/platsbanken/annonser/31895523) | Bolagsverket | Sundsvall, Sweden | 23 Dec |
 | [Solution Engineer, Integration](https://arbetsformedlingen.se/platsbanken/annonser/31895344) | Sandvik Aktiebolag | Stockholm, Sweden | 23 Dec |
-| [Senior SAP CPI Developer / Senior SAP Integration Suite Developer](https://careers.nttdata.com/global/en/job/193bcbe88b4dd30/Senior-SAP-CPI-Developer-Senior-SAP-Integration-Suite-Developer) | NTT DATA | Brasov, Romania; Iasi, Romania; Bucuresti, Romania; Cluj, Romania; Serbia remote RS, Romania; Sibiu, Romania; Timisoara, Romania; Novi Sad RS, Romania; Romania | 23 Dec |
-| [Senior .NET Engineer - Partner Integrations](https://apply.workable.com/j/1973DE9F0A) | Future Publishing | Cardiff, United Kingdom (remote) | 23 Dec |
-| [Business Integration Expert](https://phoenixpbs.bamboohr.com/careers/294) | phoenixpbs | Vilnius, Lithuania | 23 Dec |
-| [Engineering Manager (Team Lead), Back Office & Integrations](https://apply.workable.com/j/3C2E7B989E) | Alex Staff Agency | Rotterdam, Netherlands | 23 Dec |
-| [API Management-specialist inom integration och AI](https://arbetsformedlingen.se/platsbanken/annonser/31893163) | Maxitech AB | STOCKHOLM, Sweden | 22 Dec |
-| [Senior Backend Software Engineer – PayPal Integration](https://jobs.lever.co/jobgether/71db1fb1-55d8-4de7-bb5c-579b49458fcb) | jobgether | UK (Remote) | 22 Dec |
 
-## Implementation (25)
+## Implementation (12)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Agent Deployment Manager](https://jobs.ashbyhq.com/Clera/be0091f0-0987-4c5f-af76-dc9ba80ca3a4) | Clera | Berlin | 29 Dec |
 | [Consultant implementatie & optimalisatie (32-40H)](https://jobs.elari.nl/jobs/8949147-consultant-implementatie-optimalisatie-32-40h) | Elari B.V. | Haarlem, Netherlands | 28 Dec |
 | [Junior Implementation Associate – Phone Assistant (x/f/m)](https://jobs.ashbyhq.com/doctolib/7f88ed52-3dc2-4d25-ae96-b7c43189c98d) | Doctolib | Berlin | 28 Dec |
 | [Implementeringskonsulent](https://intempusaps.teamtailor.com/jobs/8948057-implementeringskonsulent) | Intempus ApS | Højbjerg, Denmark | 28 Dec |
 | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10635800/delivery-consultant-devops-aws-professional-services) | Amazon | London, England, GBR | 28 Dec |
 | [Implementierungsspezialist:in - in Berlin](https://momomedical.recruitee.com/o/implementierungsspezialistin-in-berlin) | Momo Medical | Remote job, Germany (Remote) | 24 Dec |
 | [Customer Success Engineer – UK or Ireland](https://jobs.lever.co/jobgether/28de3725-16be-44a6-8acb-ae7c7fb96a0c) | jobgether | Ireland (Remote) | 24 Dec |
-| [Senior ServiceNow Solution Consultant (w/m/x) in Innsbruck/Graz/Wien](https://careers.nttdata.com/global/en/job/10f9aad02ee9e10/Senior-ServiceNow-Solution-Consultant-w-m-x-in-Innsbruck-Graz-Wien) | NTT DATA | Wien, Austria; Graz, Austria; Innsbruck, Austria; österreichweit, Austria | 24 Dec |
 | [Implementation Consultant](https://jobs.ashbyhq.com/upguard/921dabc1-99f5-4b94-bf42-203f5f060c55) | Upguard | London | 23 Dec |
 | [Cloud Platform Engineer](https://apheris.jobs.personio.de/job/2949299) | apheris | Remote (UTC +/- 2 hrs) | 23 Dec |
 | [Implementation Manager](https://jobs.ashbyhq.com/everfield/b12c5d7c-136d-4919-81c6-ccd6743c88db) | Everfield | Germany - Remote | 23 Dec |
 | [Senior Consultant – Business Analysis, Software Implementation & AI Solutions](https://jobs.lever.co/jobgether/88053677-5273-4a2d-9cb0-4330b2279d72) | jobgether | Italy (Remote) | 23 Dec |
 | [Senior Deployment Strategist - Sustainability & AI (f/m/x)](https://tanso.jobs.personio.de/job/2948819) | Tanso Technologies GmbH | Munich | 23 Dec |
-| [Network & Infrastructure Engineer - Global Field Engineer](https://srtmarine.bamboohr.com/careers/468) | srtmarine | Glasgow, Glasgow City, United Kingdom | 23 Dec |
-| [Data Onboarding Specialist (EDI)](https://job-boards.greenhouse.io/addepar1/jobs/8996414002) | Addepar | Edinburgh, UK | 22 Dec |
-| [Senior Field Engineer - UK](https://jobs.ashbyhq.com/goteleport/c97b98b9-c399-442a-b69d-dc6c1ea0a40b) | goteleport | London, England | 22 Dec |
-| [Professional Services Engineer](https://job-boards.eu.greenhouse.io/scbitdefendersrl/jobs/5078992101) | Bitdefender | Paris | 22 Dec |
-| [Partnership Implementation Manager (HAPI)](https://jobs.smartrecruiters.com/VONQ/744000168530169-partnership-implementation-manager-hapi-) | VONQ | Rotterdam, South Holland, Netherlands (Remote) | 22 Dec |
-| [(Senior) Projektmanager:in Onboarding & Integration (m/w/d)](https://jobs.ashbyhq.com/ralph/0acb5e2a-7611-4002-8cd6-1a24728f9abc) | Ralph | Berlin HQ | 22 Dec |
-| [Implementation Manager (SaaS / Client Onboarding)](https://careers.n-ix.com/jobs/5086781101?gh_jid=5086781101) | N-iX | European Union | 22 Dec |
-| [Senior Consultant – GRC Solution Implementation / Cloud Migration](https://jobs.lever.co/jobgether/f66549fb-0c90-4684-9a88-da9779ddb2fb) | jobgether | Spain (Remote) | 22 Dec |
-| [Senior Solution Architect/Project Manager - SAP EWM](https://jobs.smartrecruiters.com/SikaAG/744000168482359-senior-solution-architect-project-manager-sap-ewm) | Sika AG | Zürich, ZH, Switzerland | 22 Dec |
-| [Strategic Project Manager (ERP automation)](https://jobs.ashbyhq.com/blp-digital/45449d02-1f65-47dd-a1be-391ebc4db68e) | blp-digital | Munich | 22 Dec |
-| [Senior Project Manager (ERP automation)](https://jobs.ashbyhq.com/blp-digital/d6c98c79-5b28-4f42-8167-6bb48caa1092) | blp-digital | Munich | 22 Dec |
-| [Junior Project Manager (ERP Automation)](https://jobs.ashbyhq.com/blp-digital/c24c2d52-1e01-46e6-a660-b23f504f8316) | blp-digital | Munich | 22 Dec |
-| [Implementation Consultant](https://jobs.ashbyhq.com/aceve/c2d585b9-8fea-4eb8-b2f5-f54b511cb8f1) | Aceve | Stockholm | 22 Dec |
 
-## Solutions (36)
+## Solutions (32)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Solution Architect - Teamcenter H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169252625-solution-architect-teamcenter-h-f) | ASSYSTEM | Courbevoie, IDF, France | 29 Dec |
+| [Solution Architect - PLM 3DX H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169249889-solution-architect-plm-3dx-h-f) | ASSYSTEM | Courbevoie, IDF, France | 29 Dec |
+| [Software Development \| Solution Architect](https://jobs.smartrecruiters.com/Devoteam/744000169239708-software-development-solution-architect) | Devoteam G Cloud Germany | Lisboa, Portugal | 29 Dec |
+| [Solution Architect – E-Commerce, Order Management & Integrations](https://arbetsformedlingen.se/platsbanken/annonser/31908124) | Veritaz AB | Stockholm, Sweden | 29 Dec |
+| [Solution Architect – E-Commerce Integrations & Order Management](https://arbetsformedlingen.se/platsbanken/annonser/31908101) | Veritaz AB | Solna, Sweden | 29 Dec |
+| [Solutions Architect](https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/5081381101) | Veeam Software | Paris, France | 29 Dec |
 | [Lösningsarkitekt inom IT-säkerhet](https://arbetsformedlingen.se/platsbanken/annonser/31906457) | Agile Resources AB | Luleå, Sweden | 29 Dec |
+| [OpenText ECM - Solution Architect](https://careers.epam.com/en/vacancy/opentext-ecm-solution-architect-bltpfq7xcdk1wq9021c_en) | EPAM Systems | Poland (Remote) | 29 Dec |
+| [Solution Architect, Autonomous Enterprise](https://careers.epam.com/en/vacancy/solution-architect-autonomous-enterprise-bltezn31fdx2xv7xc7i_en) | EPAM Systems | Armenia; Georgia; Kazakhstan; Kyrgyzstan; Uzbekistan; Belarus (Remote) | 29 Dec |
 | [Lösningsarkitekt e-handel och orderflöden (Stockholm)](https://arbetsformedlingen.se/platsbanken/annonser/31906176) | Soros Consulting AB | Stockholm, Sweden | 28 Dec |
 | [Lösningsarkitekt – motverka välfärdsbrott med data](https://arbetsformedlingen.se/platsbanken/annonser/31904752) | Arbetsförmedlingen | Solna, Sweden | 28 Dec |
+| [Salesforce Solution Architect](https://careers.epam.com/en/vacancy/salesforce-solution-architect-bltxq8xb570o4wtdjvx_en) | EPAM Systems | Croatia | 28 Dec |
 | [Business Solution Architect](https://careers.epam.com/en/vacancy/business-solution-architect-bltdyza6uvbpdcxgk7h_en) | EPAM Systems | Croatia | 28 Dec |
 | [Lösningsarkitekt till Helo](https://arbetsformedlingen.se/platsbanken/annonser/31902232) | Mpya Life Science AB | Göteborg, Sweden | 27 Dec |
 | [Solutions Architect - Pre Sales](https://jobs.ashbyhq.com/hyperexponential/6f2de6b9-0a3b-405e-b407-cea05919e367) | hyperexponential | London (hybrid) | 27 Dec |
@@ -114,7 +99,6 @@ The full board has 727 roles this week. It also lists ads from job search engine
 | [Senior Solution Architect E-commerce, Omnichannel & Order Management](https://arbetsformedlingen.se/platsbanken/annonser/31900021) | Hykmann Global Business Solutions AB | STOCKHOLM, Sweden | 24 Dec |
 | [Resident Solutions Architect – Databricks (m/f/d)](https://job-boards.eu.greenhouse.io/ultratendency/jobs/5088601101) | Ultratendency | Magdeburg, Saxony-Anhalt, Germany | 24 Dec |
 | [Solution Architect Datacenter Facilities](https://automation.recruitee.com/o/solution-architect-datacenter-facilities) | Automation NV | Halle, Vlaams Gewest, België | 24 Dec |
-| [Senior Solution Architect, Autonomous Enterprise](https://careers.epam.com/en/vacancy/senior-solution-architect-autonomous-enterprise-bltezn31fdx2xv7xc7i_en) | EPAM Systems | Armenia; Georgia; Kazakhstan; Kyrgyzstan; Uzbekistan (Remote) | 24 Dec |
 | [Solutions Architect Greenfield Enterprise France](https://databricks.com/company/careers/open-positions/job?gh_jid=8966773002) | Databricks | Paris, France | 23 Dec |
 | [Solution Architect with Cloud & Engineering experience (Azure & AWS)](https://careers.n-ix.com/jobs/5087249101?gh_jid=5087249101) | N-iX | European Union; Ukraine | 23 Dec |
 | [Salesforce Solution Engineer – Solution Design & Integration Architecture](https://arbetsformedlingen.se/platsbanken/annonser/31899297) | Veritaz AB | Stockholm, Sweden | 23 Dec |
@@ -128,120 +112,87 @@ The full board has 727 roles this week. It also lists ads from job search engine
 | [Senior Solution Engineer - France (Paris)](https://job-boards.greenhouse.io/onetrust/jobs/8506914) | OneTrust | Paris, France | 23 Dec |
 | [Lösningsarkitekt inom E-handel & Integration](https://arbetsformedlingen.se/platsbanken/annonser/31896934) | Agile Resources AB | Solna, Sweden | 23 Dec |
 | [Partner Solution Architect](https://jobs.ashbyhq.com/mistral.ai/beb9ce9e-c90d-466b-b407-6b89be2726d6) | mistral.ai | Paris, London | 23 Dec |
-| [Salesforce Solution Architect](https://careers.epam.com/en/vacancy/salesforce-solution-architect-blt9qulgmiomn2o014u_en) | EPAM Systems | Ukraine (Remote) | 23 Dec |
-| [Solutions Engineer (London / UK)](https://jobs.ashbyhq.com/Rox-Data-Corp/2db50ab3-cd52-4398-95a5-6ab5028d48a8) | rox-data-corp | London | 22 Dec |
-| [Solution Architect - People](https://arbetsformedlingen.se/platsbanken/annonser/31893279) | H & M Hennes & Mauritz GBC AB | Stockholm, Sweden | 22 Dec |
-| [Lösningsarkitekt inom ServiceNow](https://arbetsformedlingen.se/platsbanken/annonser/31892941) | Arbetsförmedlingen | Stockholm, Sweden | 22 Dec |
-| [Solutions Architect - Spain](https://jobs.ashbyhq.com/clickhouse/3a812755-7b40-4d59-a5ce-7e8488708296) | Clickhouse | Spain | 22 Dec |
-| [Solutions Architect Consultant](https://plexal.jobs.personio.de/job/2948015) | Plexal (City) Ltd | London | 22 Dec |
-| [Databricks Solution Architect (German-speaking)](https://job-boards.greenhouse.io/xebiacee/jobs/6304035004) | Poland and Central-Eastern Europe | Bulgaria; Poland; Romania | 22 Dec |
-| [Solution Architect - Tieto Caretech (m/f/d)](https://jobs.smartrecruiters.com/Tieto2/744000168503849-solution-architect-tieto-caretech-m-f-d-) | Tieto | Solna, Sweden | 22 Dec |
-| [Aviation Services Solution Architect - Digital Solutions & Industrial IT](https://arbetsformedlingen.se/platsbanken/annonser/31888138) | SAAB Aktiebolag | Linköping, Sweden | 22 Dec |
-| [Solutions Architect](https://job-boards.greenhouse.io/wrike/jobs/4766476005) | Wrike | Ireland - Remote | 22 Dec |
-| [Solution Architect – Software & AI](https://werkenbijadesso.recruitee.com/o/solution-architect-software-ai) | adesso Netherlands | Utrecht, Netherlands | 22 Dec |
-| [Lösningsarkitekt på det medarbetarägda konsultbolaget](https://techseed.teamtailor.com/jobs/8932578-losningsarkitekt-pa-det-medarbetaragda-konsultbolaget) | TechSeed | Göteborg, Sweden | 22 Dec |
 
-## Applied AI (22)
+## Applied AI (14)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Ingénieur IA et Automatisation H/F/X](https://itracing-1749199701.teamtailor.com/jobs/8952968-ingenieur-ia-et-automatisation-h-f-x) | I-TRACING | Courbevoie, France | 29 Dec |
+| [Senior AI Solutions Engineer](https://jobs.ashbyhq.com/oyster/34e9f726-4461-4ef7-9724-a0aba8c72a76) | oyster | EMEA | 29 Dec |
+| [AI Agent Engineer Intern (Internship)](https://apply.workable.com/j/A3E5F84539) | GetVocal AI | Paris, France | 29 Dec |
 | [Extracurricular Internship: AI & Automation Developer, Procurement Quality (m/f/div)](https://jobs.smartrecruiters.com/BoschGroup/744000169109629-extracurricular-internship-ai-automation-developer-procurement-quality-m-f-div-) | Bosch | Aveiro, Portugal | 28 Dec |
 | [AI Solutions Engineer – Applied AI & Automation](https://jobs.smartrecruiters.com/BoschGroup/744000169105419-ai-solutions-engineer-applied-ai-automation) | Bosch | Manisa, Türkiye | 28 Dec |
 | [Applied AI Engineer](https://arbetsformedlingen.se/platsbanken/annonser/31903494) | Apotea Sverige AB | Stockholm, Sweden | 28 Dec |
 | [Senior AI Solution Architect & Builder (F-M-D)](https://jobs.lever.co/jobgether/a3673b2e-3eba-4dfb-90fd-35624d9d4e21) | jobgether | France (Remote) | 28 Dec |
 | [Senior AI Platform Engineer / AI Architect - Microsoft Technologies](https://careers.epam.com/en/vacancy/senior-ai-platform-engineer-ai-architect-microsoft-technologies-bltnnz5nqghzc8chxro_en) | EPAM Systems | Netherlands (Remote) | 28 Dec |
-| [Platform Engineer with AI](https://careers.nttdata.com/global/en/job/1b035982c35e850/Platform-Engineer-with-AI) | NTT DATA | Cluj, Romania; Timisoara, Romania; Iasi, Romania; Romania; Bucuresti, Romania; Sibiu, Romania; Brasov, Romania | 26 Dec |
 | [Applied AI Engineer](https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c) | Clera | Munich | 25 Dec |
 | [AI Solutions Engineer - Agents & Automation](https://apply.workable.com/j/345E265FE0) | HeadQuarters | Serbia (remote) | 25 Dec |
 | [Gen AI & FCP Technology Consultant – Senior Consultant to Director (several positions, level depends on experience)](https://careers.zandersgroup.com/jobs/8945047-gen-ai-fcp-technology-consultant-senior-consultant-to-director-several-positions-level-depends-on) | Zanders | Utrecht, Netherlands; Antwerpen, Belgium | 24 Dec |
 | [Forward Deployed AI Engineer](https://jobs.smartrecruiters.com/TTP1/744000168765681-forward-deployed-ai-engineer) | TTP | Cambridge, England, United Kingdom | 23 Dec |
 | [Internship – Broadcast AI & Automation](https://kosmos.teamtailor.com/jobs/8940948-internship-broadcast-ai-automation) | Kings League | Barcelona, Spain | 23 Dec |
 | [AI Solutions Engineer, Business Automation (f/m/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087893101) | Isar Aerospace | Parsdorf, Bavaria, Germany | 23 Dec |
-| [Lead Python Engineer — MCP Protocol & Tool Integration](https://careers.epam.com/en/vacancy/lead-python-engineer-mcp-protocol-tool-integration-bltbcg5ex4ozz8kn0p7_en) | EPAM Systems | Ukraine (Remote) | 23 Dec |
-| [AI Agent Engineer Intern - Portugal (Estágio IEFP)](https://apply.workable.com/j/42F79B2FE8) | GetVocal AI | Lisbon, Portugal | 23 Dec |
-| [Applied AI Engineer](https://ailylabs.jobs.personio.de/job/2948295) | Aily Labs SLU | Barcelona | 22 Dec |
-| [Finance AI & Automation Analyst](https://experiencegift.recruitee.com/o/finance-ai-automation-analyst) | Experiencegift | Amsterdam, Noord-Holland, Netherlands | 22 Dec |
-| [AI Implementation Lead](https://karriar.castra.se/jobs/8936598-ai-implementation-lead) | Castra Group AB | Sundbyberg, Sweden | 22 Dec |
-| [Forward Deployed AI Engineer (f/m/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087091101) | Isar Aerospace | Parsdorf, Bavaria, Germany | 22 Dec |
-| [Senior Agent Platform Engineer (f/m/d)](https://job-boards.eu.greenhouse.io/isaraerospace/jobs/5087105101) | Isar Aerospace | Parsdorf, Bavaria, Germany | 22 Dec |
-| [AI Automation Engineer](https://jobs.ashbyhq.com/harmattan-ai/cc9d3bd7-0eca-473d-b2b0-5a62b1641d1f) | harmattan-ai | Paris | 22 Dec |
-| [AI Solutions Engineer/ AI Enablement Engineer (m/f/d)](https://jobs.smartrecruiters.com/Redcare-Pharmacy/744000168502466-ai-solutions-engineer-ai-enablement-engineer-m-f-d-) | Redcare Pharmacy | Köln, NRW, Germany | 22 Dec |
-| [Agentic Low-Code Developer (Microsoft Copilot Studio)](https://werkenbijadesso.recruitee.com/o/agentic-low-code-developer-microsoft-copilot-studio) | adesso Netherlands | Utrecht, Netherlands | 22 Dec |
 
-## Automation (8)
+## Automation (5)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Senior Software Engineer – Automation & Platforms (m/w/d)](https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000169225049-senior-software-engineer-automation-platforms-m-w-d-) | Ströer SE & Co. KGaA (Ströer Gruppe) | Hamburg, HH, Germany | 29 Dec |
+| [Senior Marketing Automation Specialist](https://apply.workable.com/j/D8D86AE2F4) | Inspired Thinking Group (ITG) | United Kingdom (remote) | 29 Dec |
 | [Intern – Automation, AI & Data Analytics (w/m/d)](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) | Enpal | Berlin | 28 Dec |
 | [Automation Developer - Vollzeit, vor Ort - (n8n / Zapier / Make) (m/w/d)](https://karriere.goldmantax.de/o/automation-developer-vollzeit-vor-ort-n8n-zapier-make-m-w-d-2026-12-28-tk5wn) | Goldmantax | Düsseldorf, Nordrhein-Westfalen, Deutschland | 28 Dec |
 | [Senior / Lead Automation Architect - Red Hat Ansible Automation Platform (AAP) (H/F)](https://jobs.smartrecruiters.com/Devoteam/744000168785655-senior-lead-automation-architect-red-hat-ansible-automation-platform-aap-h-f-) | Devoteam G Cloud Germany | Levallois-Perret, IDF, France | 23 Dec |
-| [Software Engineering Lead, Automation & Service Reliability (f/m)](https://jobs.smartrecruiters.com/BoschGroup/744000168563575-software-engineering-lead-automation-service-reliability-f-m-) | Bosch | Warszawa, Województwo mazowieckie, Poland | 22 Dec |
-| [AI & Automationsutvecklare till samhällsviktigt bolag i Malmö\!](https://arbetsformedlingen.se/platsbanken/annonser/31891737) | Xamera AB | Malmo, Sweden | 22 Dec |
-| [Senior HR Insights & Automation Specialist](https://jobs.smartrecruiters.com/TheAA1/744000168530773-senior-hr-insights-automation-specialist) | The AA | Basingstoke, England, United Kingdom | 22 Dec |
-| [Senior People Data & Automation Analyst](https://jobs.smartrecruiters.com/TheAA1/744000168532223-senior-people-data-automation-analyst) | The AA | Basingstoke, England, United Kingdom | 22 Dec |
-| [IT-tekniker med fokus på support & automatisering av arbetsflöden](https://arbetsformedlingen.se/platsbanken/annonser/31888029) | Academic Work Sweden AB | Göteborg, Sweden | 22 Dec |
 
-## Business systems (14)
+## Business systems (12)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Solution Engineer inom Inbound Logistics](https://arbetsformedlingen.se/platsbanken/annonser/31908534) | Agile Resources AB | Göteborg, Sweden | 29 Dec |
+| [ERP Solutions Architect (Sage X3)](https://mysoft.breezy.hr/p/83a60753f92301-erp-solutions-architect-sage-x3) | Mysoft | Church Crookham, United Kingdom (Remote) | 29 Dec |
+| [Senior Accounting Manager (Core Operations / R2R & Automation)](https://jobs.ashbyhq.com/babbel/8c9ee174-8487-4f04-b386-c0ceef1801eb) | babbel | Berlin | 29 Dec |
+| [Senior Accounting Manager (Cash Cycle / P2P & Automation)](https://jobs.ashbyhq.com/babbel/137e0def-3d33-4f61-a4d0-185cdbd57db8) | babbel | Berlin | 29 Dec |
+| [Marketing Automation Specialist](https://apply.workable.com/j/957355CD9F) | Inspired Thinking Group (ITG) | Bracknell, United Kingdom | 29 Dec |
 | [Lösningsarkitekt - Finance & Operations Göteborg el. Stockholm](https://arbetsformedlingen.se/platsbanken/annonser/31905797) | Bumbli Group AB | Göteborg, Sweden | 28 Dec |
 | [M3 Solution Architect - Manufacturing](https://arbetsformedlingen.se/platsbanken/annonser/31902596) | Epiroc Rock Drills Aktiebolag | Örebro, Sweden | 28 Dec |
 | [SAP Finance Consultant – General Ledger & Process Automation \| UK](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation-uk) | Yopeso Romania SRL | Remote job, United Kingdom (Remote) | 24 Dec |
 | [SAP Finance Consultant – General Ledger & Process Automation](https://careers.yopeso.com/o/sap-finance-consultant-general-ledger-process-automation-germany) | Yopeso Romania SRL | Germany (Remote), Remote job, Romania (Remote) | 24 Dec |
-| [ERP Solutions Architect (Sage X3)](https://mysoft.breezy.hr/p/83a60753f92301-erp-solutions-architect-sage-x3) | Mysoft | Church Crookham, United Kingdom (Remote) | 24 Dec |
 | [ERP Solution Architect (m/f/d)](https://ekkiden.recruitee.com/o/erp-solution-architect-mwd) | Ekkiden | Essen, Hessen, Germany | 23 Dec |
 | [Sage X3 ERP Consultant (Manufacturing & Distribution)](https://mysoft.breezy.hr/p/e59e330ead4301-sage-x3-erp-consultant-manufacturing-distribution) | Mysoft | Church Crookham, United Kingdom (Remote) | 23 Dec |
-| [SAP Systemspecialist med fokus på SAP BW och integrationer](https://arbetsformedlingen.se/platsbanken/annonser/31896996) | Agile Resources AB | Göteborg, Sweden | 23 Dec |
 | [BI- och integrationsansvarig till Strukton Rail](https://arbetsformedlingen.se/platsbanken/annonser/31895057) | Strukton Rail Aktiebolag | Stockholm, Sweden | 23 Dec |
-| [Dynamics 365 CE Solution Architect with Copilot](https://careers.epam.com/en/vacancy/dynamics-365-ce-solution-architect-with-copilot-blt6kd1g4e57o3vexd7_en) | EPAM Systems | Ukraine (Remote) | 23 Dec |
-| [IT Business Process Engineer - Aviation](https://ontarget.recruitee.com/o/it-business-process-engineer-aviation) | OnTarget Communications | Bordeaux, Nouvelle-Aquitaine, France | 22 Dec |
-| [WorkforceTech Client \#1 \| Professional Services Manager (Offline & Online)](https://sd-solutions.breezy.hr/p/b5ab111084cc01-workforcetech-client-1-professional-services-manager-offline-online) | SD Solutions | Tbilisi, Georgia | 22 Dec |
-| [ERP Enterprise architect Alleima IT](https://arbetsformedlingen.se/platsbanken/annonser/31890162) | Alleima AB | SANDVIKEN, Sweden | 22 Dec |
-| [Business Analyst (Procurement & Process Automation)](https://jobs.smartrecruiters.com/Inetum2/744000168497444-business-analyst-procurement-process-automation-) | Inetum | Lisbon, Portugal | 22 Dec |
 
-## Consulting (7)
+## Consulting (6)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Cloud Connect : Architecture applicative, intégration et middleware : quels défis pour la modernisation du SI ? (Stage de fin d'études)](https://jobs.smartrecruiters.com/Wavestone1/744000169195580-cloud-connect-architecture-applicative-integration-et-middleware-quels-defis-pour-la-modernisation-du-si-stage-de-fin-d-etudes-) | Wavestone | Paris, Île-de-France, France | 29 Dec |
 | [Senior Delivery Consultant - AI/ML, Professional Services - AWS Industries](https://www.amazon.jobs/en/jobs/10637919/senior-delivery-consultant-ai-ml-professional-services-aws-industries) | Amazon | London, England, GBR | 28 Dec |
 | [Senior Data Scientist AI/ML, AWS Professional Services](https://www.amazon.jobs/en/jobs/10635797/senior-data-scientist-ai-ml-aws-professional-services) | Amazon | London, England, GBR | 28 Dec |
 | [Senior Systems Architect](https://careers.epam.com/en/vacancy/senior-systems-architect-blt4ab6e2bde9e6f0b4_en) | EPAM Systems | Netherlands (Remote) | 28 Dec |
-| [Cloud Connect : Architecture applicative, intégration et middleware : quels défis pour la modernisation du SI ? (Stage de fin d'études)](https://jobs.smartrecruiters.com/Wavestone1/744000168898099-cloud-connect-architecture-applicative-integration-et-middleware-quels-defis-pour-la-modernisation-du-si-stage-de-fin-d-etudes-) | Wavestone | Paris, Île-de-France, France | 24 Dec |
 | [Enterprise Architect (m/f/d)](https://careereu.infotreeglobal.com/jobs/8943761-enterprise-architect-m-f-d) | Infotree Global Solutions | Munich, Germany | 24 Dec |
 | [Software Solution Architect](https://arbetsformedlingen.se/platsbanken/annonser/31897302) | Integro Consulting AB | GÖTEBORG, Sweden | 23 Dec |
-| [Solutions Consultant II](https://job-boards.greenhouse.io/hudl/jobs/8493211) | Hudl | Chiavari, Italy | 22 Dec |
 
-## Data (10)
+## Data (11)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Analytics Engineer – Revenue & Fabric (d/f/m)](https://cyclomediatechnology.recruitee.com/o/analytics-engineer-revenue-fabric-dfm) | Cyclomedia Technology | Zaltbommel, Gelderland, Netherlands | 29 Dec |
 | [Solution Architect – Azure Data Architecture & Credit Risk](https://arbetsformedlingen.se/platsbanken/annonser/31904294) | Veritaz AB | Stockholm, Sweden | 28 Dec |
 | [Senior Analytics Engineer](https://karriar.castra.se/jobs/8948243-senior-analytics-engineer) | Castra Group AB | Sundbyberg, Sweden | 28 Dec |
 | [Senior Solutions Consultant – Databricks (m/f/d)](https://jobs.lever.co/jobgether/36780e94-2f92-4a70-8499-8fe2264f8021) | jobgether | Germany (Remote) | 28 Dec |
+| [Software Developer, Data & Integrations](https://apply.workable.com/j/DDB371BCAF) | Capture One | Athens, Greece | 28 Dec |
 | [Senior Solutions Consultant – Databricks (m/f/d)](https://job-boards.eu.greenhouse.io/ultratendency/jobs/5088780101) | Ultratendency | Magdeburg, Saxony-Anhalt, Germany | 24 Dec |
 | [Interim - Azure Data Platform Engineer](https://athora.recruitee.com/o/interim-azure-data-platform-engineer) | Athora Netherlands | Amsterdam, Noord-Holland, Nederland | 24 Dec |
 | [Data Operations Engineer](https://jobs.ashbyhq.com/harvey/49d9215e-68e8-4391-a517-1790530e6ad4) | Harvey | Remote | 23 Dec |
 | [Senior Data & Analytics Engineer (m/f/d)](https://job-boards.eu.greenhouse.io/agilerobotsse/jobs/5087316101) | Agile Robots SE | Munich, Bavaria, Germany | 23 Dec |
 | [Data & AI Solution Architect](https://arbetsformedlingen.se/platsbanken/annonser/31896924) | Agile Resources AB | Göteborg, Sweden | 23 Dec |
 | [Senior Analytics Engineer](https://job-boards.eu.greenhouse.io/ebury/jobs/5087675101) | Ebury | Madrid | 23 Dec |
-| [Senior Analytics Engineer](https://fairphone.jobs.personio.de/job/2947679) | FairPhone B.V. | Amsterdam | 22 Dec |
 
-## Industrial (1)
-
-| Role | Company | Location | Posted |
-|---|---|---|---|
-| [Application Engineer Software / Applikationsingenieur Software (m/w/d)](https://cigusgmbh.recruitee.com/o/application-engineer-software-applikationsingenieur-software-mwd) | cigus GmbH | Roßdorf, Hessen, Deutschland | 22 Dec |
-
-## Other (5)
+## Other (3)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [Platform Engineer (Azure & Data Platform)](https://veritas.recruitee.com/o/platform-engineer-azure-data-platform-1) | Veritas | Turku - Åbo, Varsinais-Suomi, Suomi | 28 Dec |
-| [Senior Azure Platform Engineer](https://careers.nttdata.com/global/en/job/171eb78c98d7580/Senior-Azure-Platform-Engineer) | NTT DATA | Cluj, Romania; Serbia remote RS, Romania; Sibiu, Romania; Timisoara, Romania; Novi Sad RS, Romania; Brasov, Romania; Iasi, Romania; Bucuresti, Romania | 24 Dec |
 | [Senior Software Engineer - SCM & Automation](https://arbetsformedlingen.se/platsbanken/annonser/31896750) | SAAB Aktiebolag | Solna, Sweden | 23 Dec |
 | [DevOps Engineer (Infrastructure & Automation)](https://bluetree-group.breezy.hr/p/fc55fad5db3101-devops-engineer-infrastructure-automation) | Bluetree Group | Rotherham, United Kingdom (Remote) | 23 Dec |
-| [Azure Platform Engineer](https://lionsville.breezy.hr/p/32b38052a8de01-azure-platform-engineer) | Lionsville | Den Haag, Nederland (Remote) | 22 Dec |
 
 ## About
 
