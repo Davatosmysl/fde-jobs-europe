@@ -1,15 +1,15 @@
 # Forward deployed, integration and implementation jobs in Europe
 
-131 open roles in 21 countries, posted in the last 7 days. Updated every morning, last on 1 January 2027.
+124 open roles in 20 countries, posted in the last 7 days. Updated every morning, last on 2 January 2027.
 
 For engineers who take software the last mile: into a customer's systems, data and daily work. Every link goes to the
 employer's own posting or to a public employment service.
 
 **[All roles, with filters for country, language, seniority and remote work](https://lastmilejobs.eu/?utm_source=github)** · [RSS feed](https://lastmilejobs.eu/feed.xml) · [Hiring numbers](https://lastmilejobs.eu/hiring?utm_source=github)
 
-The full board has 782 roles this week. It also lists ads from job search engines, which aren't repeated here.
+The full board has 691 roles this week. It also lists ads from job search engines, which aren't repeated here.
 
-## Forward deployed (13)
+## Forward deployed (12)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -17,7 +17,6 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Forward Deployed Engineer / Salesforce (H/F)](https://jobs.smartrecruiters.com/Magellan/744000169520939-forward-deployed-engineer-salesforce-h-f-) | Magellan | Paris, IDF, France | 31 Dec |
 | [Forward Deployed Engineer](https://jobs.ashbyhq.com/Clera/ea51bd72-2966-4c3f-8780-6c316be71b51) | Clera | Munich | 30 Dec |
 | [Senior Forward-Deployed Engineer - EMEA (France)](https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85) | Clickhouse | France | 30 Dec |
-| [Palantir Forward Deployed Engineer](https://apply.workable.com/j/95A3CE20FF) | Infosys Consulting - Europe | London, United Kingdom | 30 Dec |
 | [Principal Forward Deployed Engineer](https://job-boards.greenhouse.io/intercom/jobs/8518046) | Fin | London, England | 29 Dec |
 | [Forward Deployed Engineer, Lumo for Business](https://job-boards.eu.greenhouse.io/proton/jobs/5089857101) | Proton | Geneva; Zurich | 29 Dec |
 | [MarTech Client \#3 \| Forward Deployed Engineer (UK)](https://sd-solutions.breezy.hr/p/259aa033225201-martech-client-3-forward-deployed-engineer-uk) | SD Solutions | London, United Kingdom | 29 Dec |
@@ -25,14 +24,14 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Sr Forward Deployed Engineer, AWS Forward Deployed Engineering](https://www.amazon.jobs/en/jobs/10638424/sr-forward-deployed-engineer-aws-forward-deployed-engineering) | Amazon | London, England, GBR | 29 Dec |
 | [Delivery Consultant - AI/ML, Professional Services - AWS Industries](https://www.amazon.jobs/en/jobs/10637920/delivery-consultant-ai-ml-professional-services-aws-industries) | Amazon | Zurich, CHE | 29 Dec |
 | [Forward Deployed Engineer – IA & Software Engineering (H/F)](https://jobs.smartrecruiters.com/ALTEN/744000169115519-forward-deployed-engineer-ia-software-engineering-h-f-) | ALTEN | Paris, IDF, France | 28 Dec |
-| [Deployment Strategist](https://jobs.ashbyhq.com/wonderful/ef6e666d-ba11-4a3c-b340-37c69193b535) | wonderful | Germany | 27 Dec |
+| [Deployment Strategist](https://jobs.ashbyhq.com/wonderful/ef6e666d-ba11-4a3c-b340-37c69193b535) | Wonderful | Germany | 27 Dec |
 
 ## Integration (8)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [Application Engineer (Informatica IDMC)](https://careers.epam.com/en/vacancy/application-engineer-informatica-idmc-bltam5e6gpr0rdd4m5j_en) | EPAM Systems | Spain (Remote) | 30 Dec |
-| [Senior Integration and Solution Specialist](https://jobs.ashbyhq.com/satispay/1af8518b-415b-4cfb-9a00-306e2ebfa5d1) | satispay | Milan, Italy | 29 Dec |
+| [Senior Integration and Solution Specialist](https://jobs.ashbyhq.com/satispay/1af8518b-415b-4cfb-9a00-306e2ebfa5d1) | Satispay | Milan, Italy | 29 Dec |
 | [Solution Architect – Warehouse Management & Retail Integrations](https://arbetsformedlingen.se/platsbanken/annonser/31908105) | Veritaz AB | Stockholm, Sweden | 29 Dec |
 | [API Platform Engineer (Apigee)](https://jobs.smartrecruiters.com/SopraSteria1/744000169217989-api-platform-engineer-apigee-) | Sopra Steria | Alacant, VC, Spain | 29 Dec |
 | [Integrationsarkitekt för digital vårdinformation (distans)](https://arbetsformedlingen.se/platsbanken/annonser/31906197) | Soros Consulting AB | Göteborg, Sweden | 28 Dec |
@@ -44,8 +43,8 @@ The full board has 782 roles this week. It also lists ads from job search engine
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
+| [Specialist Field Engineer - EMEA - Field Ops](https://coreweave.com/careers/job?4739522006&board=coreweaveu&gh_jid=4739522006) | CoreWeave Europe | London, England | 1 Jan |
 | [Implementation Consultant (Legal Engineer)](https://jobs.ashbyhq.com/juro/1b1d20f2-a33b-4f29-aad4-f1b9928b7580) | juro | London (UK) | 31 Dec |
-| [Customer Engineer (Greek speaking)](https://apply.workable.com/j/C5517FCF6D) | Open | Greece (remote) | 31 Dec |
 | [Senior Consultant Migrations, AWS Professional Services](https://www.amazon.jobs/en/jobs/10637922/senior-consultant-migrations-aws-professional-services) | Amazon | London, England, GBR | 30 Dec |
 | [Senior Delivery Consultant - Migrations, AWS Professional Services](https://www.amazon.jobs/en/jobs/10637924/senior-delivery-consultant-migrations-aws-professional-services) | Amazon | Madrid, Community of Madrid, ESP | 30 Dec |
 | [Agent Deployment Manager](https://jobs.ashbyhq.com/Clera/be0091f0-0987-4c5f-af76-dc9ba80ca3a4) | Clera | Berlin | 29 Dec |
@@ -54,7 +53,7 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Implementeringskonsulent](https://intempusaps.teamtailor.com/jobs/8948057-implementeringskonsulent) | Intempus ApS | Højbjerg, Denmark | 28 Dec |
 | [Delivery Consultant - DevOps, AWS Professional Services](https://www.amazon.jobs/en/jobs/10635800/delivery-consultant-devops-aws-professional-services) | Amazon | London, England, GBR | 28 Dec |
 
-## Solutions (23)
+## Solutions (21)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -65,8 +64,6 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Sr. GIS Solution Engineer - AEC and Infrastructure](https://www.esri.com/careers/5336324007?gh_jid=5336324007) | Esri | Rotterdam, NL | 30 Dec |
 | [ServiceNow Solution Architect](https://jobs.smartrecruiters.com/DeloitteNordic/744000169383739-servicenow-solution-architect) | Deloitte | Helsinki, Uusimaa, Finland | 30 Dec |
 | [Solutions Engineering Intern](https://jobs.solarwinds.com/job-detail/?gh_jid=4767315005&gh_jid=4767315005) | SolarWinds | Cork, Ireland | 30 Dec |
-| [Solution Architect - Teamcenter H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169252625-solution-architect-teamcenter-h-f) | ASSYSTEM | Courbevoie, IDF, France | 29 Dec |
-| [Solution Architect - PLM 3DX H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169249889-solution-architect-plm-3dx-h-f) | ASSYSTEM | Courbevoie, IDF, France | 29 Dec |
 | [Software Development \| Solution Architect](https://jobs.smartrecruiters.com/Devoteam/744000169239708-software-development-solution-architect) | Devoteam G Cloud Germany | Lisboa, Portugal | 29 Dec |
 | [Solution Architect – E-Commerce, Order Management & Integrations](https://arbetsformedlingen.se/platsbanken/annonser/31908124) | Veritaz AB | Stockholm, Sweden | 29 Dec |
 | [Solution Architect – E-Commerce Integrations & Order Management](https://arbetsformedlingen.se/platsbanken/annonser/31908101) | Veritaz AB | Solna, Sweden | 29 Dec |
@@ -82,7 +79,7 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Solutions Architect - Pre Sales](https://jobs.ashbyhq.com/hyperexponential/6f2de6b9-0a3b-405e-b407-cea05919e367) | hyperexponential | London (hybrid) | 27 Dec |
 | [Solutions Engineer EMEA](https://jobs.smartrecruiters.com/Wix2/744000169040698-solutions-engineer-emea) | Wix | London, United Kingdom (Remote) | 27 Dec |
 
-## Applied AI (42)
+## Applied AI (40)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
@@ -126,16 +123,12 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | [Business Automation Specialist (m/w/d) - KI & Prozesse \| Vollzeit](https://karriere.it-nunweiler.de/o/business-automation-specialist-mwd-ki-prozesse-vollzeit-3) | IT Nunweiler GmbH | Hannover, Niedersachsen, Deutschland | 26 Dec |
 | [KI-Entwickler (m/w/d) - KI-Agenten & Schnittstellen \| Vollzeit](https://karriere.it-nunweiler.de/o/ki-entwickler-mwd-ki-agenten-schnittstellen-vollzeit-3) | IT Nunweiler GmbH | Hannover, Niedersachsen, Deutschland | 26 Dec |
 | [Werkstudent KI & Prozessautomatisierung (m/w/d) \| Teilzeit](https://karriere.it-nunweiler.de/o/werkstudent-ki-prozessautomatisierung-mwd-teilzeit-2) | IT Nunweiler GmbH | Hannover, Niedersachsen, Deutschland | 26 Dec |
-| [Platform Engineer with AI](https://careers.nttdata.com/global/en/job/1b035982c35e850/Platform-Engineer-with-AI) | NTT DATA | Cluj, Romania; Timisoara, Romania; Iasi, Romania; Romania; Bucuresti, Romania; Sibiu, Romania; Brasov, Romania | 26 Dec |
-| [Applied AI Engineer](https://jobs.ashbyhq.com/Clera/72cb9cb1-2fd0-4f8b-ac64-bd1408b6370c) | Clera | Munich | 25 Dec |
 
-## Automation (7)
+## Automation (5)
 
 | Role | Company | Location | Posted |
 |---|---|---|---|
-| [GTM Engineer (Revenue Systems & Automation)](https://apply.workable.com/j/BEA05C1ACB) | WorkMotion | Spain (remote) | 30 Dec |
 | [Senior Software Engineer – Automation & Platforms (m/w/d)](https://jobs.smartrecruiters.com/StrerSECoKGaAStrerGruppe/744000169225049-senior-software-engineer-automation-platforms-m-w-d-) | Ströer SE & Co. KGaA (Ströer Gruppe) | Hamburg, HH, Germany | 29 Dec |
-| [Senior Marketing Automation Specialist](https://apply.workable.com/j/D8D86AE2F4) | Inspired Thinking Group (ITG) | United Kingdom (remote) | 29 Dec |
 | [Intern – Automation, AI & Data Analytics (w/m/d)](https://jobs.ashbyhq.com/enpal/0e6926db-1e7a-4503-9da2-5d0055793d4f) | Enpal | Berlin | 28 Dec |
 | [Automation Developer - Vollzeit, vor Ort - (n8n / Zapier / Make) (m/w/d)](https://karriere.goldmantax.de/o/automation-developer-vollzeit-vor-ort-n8n-zapier-make-m-w-d-2026-12-28-tk5wn) | Goldmantax | Düsseldorf, Nordrhein-Westfalen, Deutschland | 28 Dec |
 | [Automation Specialist (m/w/d) - KI & Workflows \| Vollzeit](https://karriere.it-nunweiler.de/o/automation-specialist-mwd-ki-workflows-vollzeit-3) | IT Nunweiler GmbH | Hannover, Niedersachsen, Deutschland | 27 Dec |
@@ -146,15 +139,15 @@ The full board has 782 roles this week. It also lists ads from job search engine
 | Role | Company | Location | Posted |
 |---|---|---|---|
 | [Senior Marketing Automation Specialist](https://jobs.lever.co/jobgether/f727a24d-9cdc-427a-94b3-1abdbb35f6c4) | jobgether | UK (Remote) | 31 Dec |
-| [Chargé.e de déploiement H/F - Luxembourg](https://apply.workable.com/j/57B2F0EBB6) | Handicap International | Luxembourg | 31 Dec |
 | [CRM Automation Manager](https://job-boards.eu.greenhouse.io/feverup/jobs/5090483101) | Fever | Madrid | 30 Dec |
 | [Marketing Automation Manager](https://job-boards.eu.greenhouse.io/feverup/jobs/5090481101) | Fever | Madrid | 30 Dec |
 | [AI Workplace Solutions Engineer](https://careers.epam.com/en/vacancy/ai-workplace-solutions-engineer-blt3er9pdmicbc5d6fx_en) | EPAM Systems | Armenia; Georgia; Kazakhstan; Kyrgyzstan; Uzbekistan (Remote) | 30 Dec |
+| [Solution Architect - Teamcenter H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169252625-solution-architect-teamcenter-h-f) | Assystem | Courbevoie, IDF, France | 29 Dec |
+| [Solution Architect - PLM 3DX H/F](https://jobs.smartrecruiters.com/ASSYSTEM/744000169249889-solution-architect-plm-3dx-h-f) | Assystem | Courbevoie, IDF, France | 29 Dec |
 | [Solution Engineer inom Inbound Logistics](https://arbetsformedlingen.se/platsbanken/annonser/31908534) | Agile Resources AB | Göteborg, Sweden | 29 Dec |
 | [ERP Solutions Architect (Sage X3)](https://mysoft.breezy.hr/p/83a60753f92301-erp-solutions-architect-sage-x3) | Mysoft | Church Crookham, United Kingdom (Remote) | 29 Dec |
 | [Senior Accounting Manager (Core Operations / R2R & Automation)](https://jobs.ashbyhq.com/babbel/8c9ee174-8487-4f04-b386-c0ceef1801eb) | babbel | Berlin | 29 Dec |
 | [Senior Accounting Manager (Cash Cycle / P2P & Automation)](https://jobs.ashbyhq.com/babbel/137e0def-3d33-4f61-a4d0-185cdbd57db8) | babbel | Berlin | 29 Dec |
-| [Marketing Automation Specialist](https://apply.workable.com/j/957355CD9F) | Inspired Thinking Group (ITG) | Bracknell, United Kingdom | 29 Dec |
 | [Lösningsarkitekt - Finance & Operations Göteborg el. Stockholm](https://arbetsformedlingen.se/platsbanken/annonser/31905797) | Bumbli Group AB | Göteborg, Sweden | 28 Dec |
 | [M3 Solution Architect - Manufacturing](https://arbetsformedlingen.se/platsbanken/annonser/31902596) | Epiroc Rock Drills Aktiebolag | Örebro, Sweden | 28 Dec |
 
